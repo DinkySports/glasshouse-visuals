@@ -8,6 +8,7 @@
       "author": "Glasshouse",
       "description": "The built-in Aurora, rewritten as a shader. Same picture, drawn by the graphics card.",
       "file": "visuals/aurora-gl/aurora-gl.glsl",
+      "sha": "34ce300349ce",
       "preview": "visuals/aurora-gl/preview.png"
     },
     {
@@ -16,6 +17,7 @@
       "author": "Glasshouse",
       "description": "A wobbling glass ball floats over a frosted copy of the cover, bending it with rainbow edges.",
       "file": "visuals/glass-cover/glass-cover.glsl",
+      "sha": "e2fe4630750a",
       "preview": "visuals/glass-cover/preview.png",
       "center": true,
       "ownsCover": true
@@ -26,6 +28,7 @@
       "author": "Glasshouse",
       "description": "Flying down a winding tunnel of neon rings; each ring lights up with a different note.",
       "file": "visuals/neon-tunnel/neon-tunnel.glsl",
+      "sha": "f502fddf7c96",
       "preview": "visuals/neon-tunnel/preview.png"
     },
     {
@@ -34,6 +37,7 @@
       "author": "Glasshouse",
       "description": "Racing over a neon landscape under a striped sun; the mountains rise with the music, bass in the middle and treble far out.",
       "file": "visuals/synth-terrain/synth-terrain.glsl",
+      "sha": "9ea4ecf34929",
       "preview": "visuals/synth-terrain/preview.png"
     }
   ]

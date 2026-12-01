@@ -9,10 +9,21 @@ or the internet, so it's safe to add one that someone else wrote.
 
 ## Adding a visual to Glasshouse
 
-1. Open the visual's folder below and download its `.glsl` file.
-2. In Glasshouse, open **Options → Community → Add a visual file** and pick it.
+**From inside the app (easiest):** open **Options → Community → Browse the gallery** and tap **Add**
+on any visual. Everything listed below is there, with its preview. When the author updates a visual,
+its button changes to **Update**. This works in the Chrome extension (YouTube Music and Spotify) and
+in the Android app.
 
-It then shows up under **Visuals → Community**. Use **Share** there to pass it on.
+**By hand:** open the visual's folder below, download its `.glsl` file, then in Glasshouse use
+**Options → Community → Add a visual file** and pick it.
+
+Either way it then shows up under **Visuals → Community**. Use **Share** there to pass it on.
+
+## Sharing your own
+
+Made something? Submit it with a pull request; [CONTRIBUTING.md](CONTRIBUTING.md#submitting-a-visual)
+walks you through it. Once it's checked and merged, it appears in everyone's in-app gallery within a
+few minutes.
 
 ## Gallery
 

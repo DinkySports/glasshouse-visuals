@@ -1,5 +1,7 @@
-// Writes index.json, the list of every visual, for a gallery in the app to read.
+// Writes index.json, the list of every visual, which the gallery in the app reads
+// (Options → Community → Browse the gallery).
 // Run: node tools/build-index.mjs   (CI runs it after each merge to main)
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse, listVisuals } from './visual.mjs';
@@ -8,10 +10,13 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const visuals = [];
 for (const v of listVisuals(root)) {
   if (v.sources.length !== 1) continue;
-  const r = parse(fs.readFileSync(path.join(v.folder, v.sources[0]), 'utf8'));
+  const bytes = fs.readFileSync(path.join(v.folder, v.sources[0]));
+  const r = parse(bytes.toString('utf8'));
   if (r.error) continue;
   const d = r.def;
-  const entry = { id: v.id, name: d.name, author: d.author, description: d.description, file: `visuals/${v.id}/${v.sources[0]}` };
+  // sha: a short fingerprint of the file, so the app can tell when a visual has been updated
+  const sha = crypto.createHash('sha256').update(bytes).digest('hex').slice(0, 12);
+  const entry = { id: v.id, name: d.name, author: d.author, description: d.description, file: `visuals/${v.id}/${v.sources[0]}`, sha };
   if (v.preview) entry.preview = `visuals/${v.id}/${v.preview}`;
   for (const k of ['center', 'round', 'ownsCover']) if (d[k]) entry[k] = true;
   visuals.push(entry);

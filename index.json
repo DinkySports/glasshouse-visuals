@@ -1,0 +1,40 @@
+{
+  "format": "glasshouse-visual-index",
+  "version": 1,
+  "visuals": [
+    {
+      "id": "aurora-gl",
+      "name": "Aurora GL",
+      "author": "Glasshouse",
+      "description": "The built-in Aurora, rewritten as a shader. Same picture, drawn by the graphics card.",
+      "file": "visuals/aurora-gl/aurora-gl.glsl",
+      "preview": "visuals/aurora-gl/preview.png"
+    },
+    {
+      "id": "glass-cover",
+      "name": "Glass Cover",
+      "author": "Glasshouse",
+      "description": "A wobbling glass ball floats over a frosted copy of the cover, bending it with rainbow edges.",
+      "file": "visuals/glass-cover/glass-cover.glsl",
+      "preview": "visuals/glass-cover/preview.png",
+      "center": true,
+      "ownsCover": true
+    },
+    {
+      "id": "neon-tunnel",
+      "name": "Neon Tunnel",
+      "author": "Glasshouse",
+      "description": "Flying down a winding tunnel of neon rings; each ring lights up with a different note.",
+      "file": "visuals/neon-tunnel/neon-tunnel.glsl",
+      "preview": "visuals/neon-tunnel/preview.png"
+    },
+    {
+      "id": "synth-terrain",
+      "name": "Synth Terrain",
+      "author": "Glasshouse",
+      "description": "Racing over a neon landscape under a striped sun; the mountains rise with the music, bass in the middle and treble far out.",
+      "file": "visuals/synth-terrain/synth-terrain.glsl",
+      "preview": "visuals/synth-terrain/preview.png"
+    }
+  ]
+}
